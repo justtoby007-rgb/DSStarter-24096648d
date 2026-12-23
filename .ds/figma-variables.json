@@ -1,0 +1,94 @@
+{
+  "$comment": "scripts/figma-tokens.mjs 가 Figma MCP 로 가져온 변수. 손으로 고치지 말고 다시 가져온다. 우리 쪽 정의는 .ds/source.json.",
+  "schema_version": "1.0",
+  "file_key": "m3GTrXjcEmOkJHOO4CC80b",
+  "imported_at": "2026-12-23T01:05:48.016Z",
+  "nodes": [
+    "4:558",
+    "52:778"
+  ],
+  "collections": [
+    {
+      "name": "Figma Layout",
+      "modes": [
+        {
+          "id": "f2",
+          "name": "Mode 1"
+        }
+      ],
+      "variables": [
+        {
+          "id": "figma-var(--sds-size-space-300)",
+          "name": "var(--sds-size-space-300)",
+          "type": "FLOAT",
+          "value": 12,
+          "figmaName": "var(--sds-size-space-300)"
+        },
+        {
+          "id": "figma-var(--sds-size-space-400)",
+          "name": "var(--sds-size-space-400)",
+          "type": "FLOAT",
+          "value": 16,
+          "figmaName": "var(--sds-size-space-400)"
+        },
+        {
+          "id": "figma-var(--sds-size-space-200)",
+          "name": "var(--sds-size-space-200)",
+          "type": "FLOAT",
+          "value": 8,
+          "figmaName": "var(--sds-size-space-200)"
+        },
+        {
+          "id": "figma-var(--sds-size-space-800)",
+          "name": "var(--sds-size-space-800)",
+          "type": "FLOAT",
+          "value": 32,
+          "figmaName": "var(--sds-size-space-800)"
+        },
+        {
+          "id": "figma-var(--sds-size-space-600)",
+          "name": "var(--sds-size-space-600)",
+          "type": "FLOAT",
+          "value": 24,
+          "figmaName": "var(--sds-size-space-600)"
+        },
+        {
+          "id": "figma-var(--sds-size-space-0)",
+          "name": "var(--sds-size-space-0)",
+          "type": "FLOAT",
+          "value": 0,
+          "figmaName": "var(--sds-size-space-0)"
+        },
+        {
+          "id": "figma-var(--sds-size-space-100)",
+          "name": "var(--sds-size-space-100)",
+          "type": "FLOAT",
+          "value": 4,
+          "figmaName": "var(--sds-size-space-100)"
+        }
+      ]
+    }
+  ],
+  "conflicts": [],
+  "typography": {
+    "status": "none",
+    "applied": false,
+    "families": [],
+    "styles": [],
+    "questions": []
+  },
+  "effects": {
+    "converted": [],
+    "review": []
+  },
+  "gradients": [],
+  "raw": {
+    "var(--sds-size-space-300)": "12",
+    "var(--sds-size-space-400)": "16",
+    "var(--sds-size-space-200)": "8",
+    "var(--sds-size-space-800)": "32",
+    "var(--sds-size-space-600)": "24",
+    "var(--sds-size-space-0)": "0",
+    "var(--sds-size-space-100)": "4"
+  }
+}
